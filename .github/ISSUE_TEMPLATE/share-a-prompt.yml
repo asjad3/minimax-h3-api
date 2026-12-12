@@ -1,0 +1,29 @@
+name: Share a prompt
+description: Send a MiniMax H3 prompt that worked well, for the examples section.
+title: "Prompt: "
+labels: [prompt]
+body:
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Video prompt
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: frame
+    attributes:
+      label: Start image or its prompt
+  - type: input
+    id: settings
+    attributes:
+      label: Duration and resolution
+      placeholder: 5 s, 720p
+  - type: input
+    id: clip
+    attributes:
+      label: Link to the clip
+  - type: input
+    id: credit
+    attributes:
+      label: How to credit you (optional)
