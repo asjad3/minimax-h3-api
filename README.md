@@ -4,7 +4,7 @@
 
 **TL;DR:** MiniMax H3 (Hailuo H3) is MiniMax's video model with stereo sound. Through the ImagineArt API it animates one start image into a 3 to 12 second clip at 480p or 768p. It costs $0.033 per second at 768p ($0.165 for a 5 s clip), from $0.03 per second at 480p.
 
-[![GitHub stars](https://img.shields.io/github/stars/imagine-art/minimax-h3-api?style=flat)](https://github.com/imagine-art/minimax-h3-api/stargazers) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE) [![Powered by ImagineArt](https://img.shields.io/badge/Powered_by-ImagineArt-111111)](https://platform.imagine.art/models/minimax/h3?utm_source=github&utm_medium=repo&utm_campaign=minimax-h3-api&utm_content=badge)
+[![GitHub stars](https://img.shields.io/github/stars/imagine-art/minimax-h3-api?style=flat&label=stars)](https://github.com/imagine-art/minimax-h3-api) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE) [![Powered by ImagineArt](https://img.shields.io/badge/Powered_by-ImagineArt-111111)](https://platform.imagine.art/models/minimax/h3?utm_source=github&utm_medium=repo&utm_campaign=minimax-h3-api&utm_content=badge)
 
 <p align="center"><img src="./assets/hero.gif" width="800" alt="MiniMax H3 API example clip: An astronaut steps out of a rover onto a red desert planet as a huge dust storm rolls in on the horizon, her s"></p>
 
