@@ -80,6 +80,25 @@ Real 35mm film still, eye-level medium-wide shot on an old subway platform, the 
 
 [Run this prompt on ImagineArt →](https://platform.imagine.art/models/minimax/h3?utm_source=github&utm_medium=repo&utm_campaign=minimax-h3-api&utm_content=example-hero)
 
+### Barbershop in stereo · 6 s
+
+<a href="./assets/clips/stereo.mp4"><img src="./assets/previews/stereo.gif" width="640" alt="MiniMax H3 example: barber runs clippers over a fade, old radio on the shelf, silent preview"></a>
+
+Video prompt (`minimax-h3`, 6 s, 768P):
+
+```text
+An old-school barbershop, a barber in a plain grey t-shirt runs clippers over a customer's fade, an old radio plays softly on a shelf. Locked-off camera, the barber stays on the left, his t-shirt stays plain grey with no print, real 35mm film look, correct hands, no text, no logos. Sound: clippers buzzing on the left, the radio on the right, low chatter in the middle.
+```
+
+<details><summary>Start frame prompt (seedream-v5.5, then nano-banana-pro edit: plain grey t-shirt, 16:9)</summary>
+
+```text
+Real 35mm film still, eye-level medium shot inside an old-school barbershop. A barber in his 40s with tattooed forearms and a short beard, wearing a white short-sleeved barber's tunic, runs electric clippers up the back of a seated customer's short fade haircut; the customer, a man in his late 20s with dark hair, sits in a classic red leather barber chair with a striped cape, seen from a three-quarter angle. On a wooden shelf to the right sits an old cream-coloured tube radio. Warm practical light, mirrors and chrome, hair clippings on the cape. Kodak Portra 400 grain, muted true-to-life colour, real skin texture with pores, correct hands with five fingers each. No text, no signs, no logos, no brand names on the clippers or radio, no posters, no watermarks, no CGI sheen, no HDR.
+```
+</details>
+
+[Run this prompt on ImagineArt →](https://platform.imagine.art/models/minimax/h3?utm_source=github&utm_medium=repo&utm_campaign=minimax-h3-api&utm_content=example-stereo)
+
 ## Quickstart (60 seconds)
 
 Get an API key at [platform.imagine.art](https://platform.imagine.art/?utm_source=github&utm_medium=repo&utm_campaign=minimax-h3-api&utm_content=quickstart), then:
