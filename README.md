@@ -6,7 +6,7 @@
 
 [![GitHub stars](https://img.shields.io/github/stars/imagine-art/minimax-h3-api?style=flat&label=stars)](https://github.com/imagine-art/minimax-h3-api) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE) [![Powered by ImagineArt](https://img.shields.io/badge/Powered_by-ImagineArt-111111)](https://platform.imagine.art/models/minimax/h3?utm_source=github&utm_medium=repo&utm_campaign=minimax-h3-api&utm_content=badge)
 
-<p align="center"><img src="./assets/hero.gif" width="800" alt="MiniMax H3 API example clip: An astronaut steps out of a rover onto a red desert planet as a huge dust storm rolls in on the horizon, her s"></p>
+<p align="center"><img src="./assets/hero.gif" width="800" alt="MiniMax H3 API example clip: busker plays guitar as a subway train rushes past behind him"></p>
 
 <p align="center"><a href="./assets/clips/hero.mp4">▶ Watch with sound</a> · <a href="https://platform.imagine.art/models/minimax/h3?utm_source=github&utm_medium=repo&utm_campaign=minimax-h3-api&utm_content=hero">Try MiniMax H3 on ImagineArt</a></p>
 
@@ -61,81 +61,24 @@ Real 35mm film still, eye-level medium shot, 40mm lens. An old man in his late 7
 
 Real MiniMax H3 clips with the exact prompts that made them. Click a clip to watch with sound, copy the prompt, or run it on ImagineArt.
 
-### Cinematic · 5 s
+### Busker and passing train · 6 s
 
-<a href="./assets/clips/hero.mp4"><img src="./assets/hero.gif" width="640" alt="MiniMax H3 hero example clip, silent preview"></a>
+<a href="./assets/clips/hero.mp4"><img src="./assets/hero.gif" width="640" alt="MiniMax H3 example: busker plays guitar as a subway train rushes past behind him, silent preview"></a>
 
-Video prompt (`minimax-h3`, 5 s, 768P):
+Video prompt (`minimax-h3`, 6 s, 768P):
 
 ```text
-An astronaut steps out of a rover onto a red desert planet as a huge dust storm rolls in on the horizon, her suit lights flickering on. Camera starts over her shoulder, then swings around to her visor reflecting the storm. Sound: boots crunching on gravel, radio static on the left channel, wind building on the right.
+A busker plays acoustic guitar on the subway platform while a real subway train rushes past on the track behind him from left to right, its lit windows streaking by; he keeps playing. Locked-off camera, real 35mm film look, correct hands on the strings, no text. Sound: guitar on the left channel, the train panning left to right.
 ```
 
-<details><summary>Start frame prompt (imagineart-2.0, 16:9)</summary>
+<details><summary>Start frame prompt (seedream-v5.5, 16:9)</summary>
 
 ```text
-Over-the-shoulder shot of one astronaut in a white suit stepping down from a single rover onto a red desert planet, a huge dust storm rolling in on the horizon, cinematic photo
+Real 35mm film still, eye-level medium-wide shot on an old subway platform, the camera facing straight across the platform toward the far tiled wall, so the train track runs horizontally from the left edge of the frame to the right edge behind him. In the foreground on the platform a busker in his mid 30s with a short beard and a dark wool beanie, wearing a worn brown corduroy jacket, sits on a small stool on the left third of the frame playing an acoustic guitar, an open plain guitar case at his feet. Behind him the platform edge with a painted safety line, then the empty track bed running left to right, then the white old ceramic tile wall. Cool fluorescent light mixed with warm light. Kodak Vision3 500T grain, muted true-to-life colour, real skin texture with pores, real wood and fabric. Correct hands with five fingers each on the strings and frets. No text, no station names, no signs, no logos on the guitar, no watermarks, no CGI sheen, no HDR.
 ```
 </details>
 
 [Run this prompt on ImagineArt →](https://platform.imagine.art/models/minimax/h3?utm_source=github&utm_medium=repo&utm_campaign=minimax-h3-api&utm_content=example-hero)
-
-### Stereo sound · 5 s
-
-<a href="./assets/clips/stereo.mp4"><img src="./assets/previews/stereo.gif" width="640" alt="MiniMax H3 stereo example clip, silent preview"></a>
-
-Video prompt (`minimax-h3`, 5 s, 768P):
-
-```text
-A jazz trio plays in a small smoky club. Camera dollies slowly left to right past the drums, then the double bass, then the piano. Sound: each instrument gets louder as the camera passes it, low crowd murmur.
-```
-
-<details><summary>Start frame prompt (imagineart-2.0, 16:9)</summary>
-
-```text
-A jazz trio playing in a small smoky club, drums in the foreground on the left, double bass and piano behind, warm low light, haze, cinematic photo
-```
-</details>
-
-[Run this prompt on ImagineArt →](https://platform.imagine.art/models/minimax/h3?utm_source=github&utm_medium=repo&utm_campaign=minimax-h3-api&utm_content=example-stereo)
-
-### Nature · 5 s
-
-<a href="./assets/clips/nature.mp4"><img src="./assets/previews/nature.gif" width="640" alt="MiniMax H3 nature example clip, silent preview"></a>
-
-Video prompt (`minimax-h3`, 5 s, 768P):
-
-```text
-Thousands of fireflies rise from a dark forest meadow at dusk as a deer slowly lifts its head. Slow push-in. Sound: crickets, grass rustling, a distant owl.
-```
-
-<details><summary>Start frame prompt (imagineart-2.0, 16:9)</summary>
-
-```text
-A dark forest meadow at dusk with the first fireflies glowing above the grass, a deer grazing with its head down in the middle distance, cinematic photo
-```
-</details>
-
-[Run this prompt on ImagineArt →](https://platform.imagine.art/models/minimax/h3?utm_source=github&utm_medium=repo&utm_campaign=minimax-h3-api&utm_content=example-nature)
-
-### Living painting · 5 s
-
-<a href="./assets/clips/painting.mp4"><img src="./assets/previews/painting.gif" width="640" alt="MiniMax H3 painting example clip, silent preview"></a>
-
-Video prompt (`minimax-h3`, 5 s, 768P):
-
-```text
-the painting comes alive inside the frame: waves start rolling, lightning flashes across the canvas, the ship rocks and the sails strain, while the frame and the wall stay perfectly still. Sound: thunder, crashing waves, creaking wood.
-```
-
-<details><summary>Start frame prompt (imagineart-2.0, 16:9)</summary>
-
-```text
-an old oil painting of a wooden sailing ship in a stormy sea, dark gold frame, museum wall, warm gallery light
-```
-</details>
-
-[Run this prompt on ImagineArt →](https://platform.imagine.art/models/minimax/h3?utm_source=github&utm_medium=repo&utm_campaign=minimax-h3-api&utm_content=example-painting)
 
 ## Quickstart (60 seconds)
 
@@ -197,7 +140,7 @@ claude mcp add --transport http --scope user ImagineArt https://mcp.imagine.art 
 | Input | Type | Required | Range | Example |
 |---|---|---|---|---|
 | `image_url` | string (URL) | yes | public image URL, up to 2,048 characters | `"https://…/start.jpg"` |
-| `prompt` | string | yes | 1 to 2,000 characters | `"An astronaut steps out …"` |
+| `prompt` | string | yes | 1 to 2,000 characters | `"A busker plays acoustic …"` |
 | `duration` | integer | no | 3 to 12 seconds | `5` |
 | `resolution` | string | no | "480P" or "768P" | `"768P"` |
 
