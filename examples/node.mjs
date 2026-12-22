@@ -14,7 +14,7 @@ const frame = await imagine.image.generate({
 console.log("start frame:", frame.images?.[0]?.url);
 
 const clip = await imagine.video.generate(
-  { model: "minimax-h3", input: { image_url: frame.images?.[0]?.url, prompt: VIDEO_PROMPT, duration: 6, resolution: "768P" } },
+  { model: "minimax-h3-frames", input: { image_url: frame.images?.[0]?.url, prompt: VIDEO_PROMPT, duration: 6, resolution: "768P" } },
   { timeoutMs: 15 * 60_000 },
 );
 console.log("video:", clip.videos?.[0]?.url);

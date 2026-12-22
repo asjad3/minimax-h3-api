@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# MiniMax H3 through the ImagineArt API: start frame (imagineart-2.0), then image-to-video (minimax-h3).
+# MiniMax H3 through the ImagineArt API: start frame (imagineart-2.0), then image-to-video (minimax-h3-frames).
 # Needs IMAGINE_API_KEY, curl and jq. Run: bash examples/curl.sh
 set -euo pipefail
 : "${IMAGINE_API_KEY:?Set IMAGINE_API_KEY (see .env.example)}"
@@ -23,5 +23,5 @@ id=$(post image/generate "$(jq -n --arg p "$FRAME_PROMPT" '{model: "imagineart-2
 frame=$(wait_for "$id" | jq -r '.data.images[0].url')
 echo "start frame: $frame"
 
-id=$(post video/generate "$(jq -n --arg u "$frame" --arg p "$VIDEO_PROMPT" '{model: "minimax-h3", input: {image_url: $u, prompt: $p, duration: 6, "resolution": "768P"}}')" | jq -r .data.id)
+id=$(post video/generate "$(jq -n --arg u "$frame" --arg p "$VIDEO_PROMPT" '{model: "minimax-h3-frames", input: {image_url: $u, prompt: $p, duration: 6, "resolution": "768P"}}')" | jq -r .data.id)
 wait_for "$id" | jq -r '.data.videos[0].url'

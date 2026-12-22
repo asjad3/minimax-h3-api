@@ -2,7 +2,7 @@
 
 # MiniMax H3 API (Hailuo H3 API, MiniMax Hailuo 3, minimax-h3)
 
-**TL;DR:** MiniMax H3 (Hailuo H3) is MiniMax's video model with stereo sound. Through the ImagineArt API it animates one start image into a 3 to 12 second clip at 480p or 768p. It costs $0.033 per second at 768p ($0.165 for a 5 s clip), from $0.03 per second at 480p.
+**TL;DR:** MiniMax H3 (Hailuo H3) is MiniMax's video model with stereo sound. Through the ImagineArt API it animates one start image into a 5 to 15 second clip at 480p or 768p. It costs $0.033 per second at 768p ($0.165 for a 5 s clip), from $0.03 per second at 480p.
 
 [![GitHub stars](https://img.shields.io/github/stars/imagine-art/minimax-h3-api?style=flat&label=stars)](https://github.com/imagine-art/minimax-h3-api) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE) [![Powered by ImagineArt](https://img.shields.io/badge/Powered_by-ImagineArt-111111)](https://platform.imagine.art/models/minimax/h3?utm_source=github&utm_medium=repo&utm_campaign=minimax-h3-api&utm_content=badge)
 
@@ -65,7 +65,7 @@ Real MiniMax H3 clips with the exact prompts that made them. Click a clip to wat
 
 <a href="./assets/clips/hero.mp4"><img src="./assets/hero.gif" width="640" alt="MiniMax H3 example: busker plays guitar as a subway train rushes past behind him, silent preview"></a>
 
-Video prompt (`minimax-h3`, 6 s, 768P):
+Video prompt (`minimax-h3-frames`, 6 s, 768P):
 
 ```text
 A busker plays acoustic guitar on the subway platform while a real subway train rushes past on the track behind him from left to right, its lit windows streaking by; he keeps playing. Locked-off camera, real 35mm film look, correct hands on the strings, no text. Sound: guitar on the left channel, the train panning left to right.
@@ -84,7 +84,7 @@ Real 35mm film still, eye-level medium-wide shot on an old subway platform, the 
 
 <a href="./assets/clips/stereo.mp4"><img src="./assets/previews/stereo.gif" width="640" alt="MiniMax H3 example: barber runs clippers over a fade, old radio on the shelf, silent preview"></a>
 
-Video prompt (`minimax-h3`, 6 s, 768P):
+Video prompt (`minimax-h3-frames`, 6 s, 768P):
 
 ```text
 An old-school barbershop, a barber in a plain grey t-shirt runs clippers over a customer's fade, an old radio plays softly on a shelf. Locked-off camera, the barber stays on the left, his t-shirt stays plain grey with no print, real 35mm film look, correct hands, no text, no logos. Sound: clippers buzzing on the left, the radio on the right, low chatter in the middle.
@@ -107,14 +107,14 @@ Get an API key at [platform.imagine.art](https://platform.imagine.art/?utm_sourc
 export IMAGINE_API_KEY=your_key
 ```
 
-MiniMax H3 on the API is image-to-video: make a start frame (any image model; here `imagineart-2.0`), then animate it.
+`minimax-h3-frames` is image-to-video: make a start frame (any image model; here `imagineart-2.0`), then animate it.
 
 ### curl
 
 ```bash
 curl -s https://api.imagine.art/v1/video/generate \
   -H "Authorization: Bearer $IMAGINE_API_KEY" -H "Content-Type: application/json" \
-  -d '{"model": "minimax-h3", "input": {"image_url": "https://…/start.jpg", "prompt": "the rider leans into the turn as the sun breaks through", "duration": 5, "resolution": "768P"}}'
+  -d '{"model": "minimax-h3-frames", "input": {"image_url": "https://…/start.jpg", "prompt": "the rider leans into the turn as the sun breaks through", "duration": 5, "resolution": "768P"}}'
 # -> {"status":"success","data":{"id":"…"}}. Poll GET /v1/generations/<id>/status until data.status is "completed"; the clip is data.videos[0].url
 ```
 
@@ -133,7 +133,7 @@ const frame = await imagine.image.generate({
 });
 
 const clip = await imagine.video.generate({
-  model: "minimax-h3",
+  model: "minimax-h3-frames",
   input: { image_url: frame.images?.[0]?.url, prompt: "the rider leans into the turn as the sun breaks through", duration: 5, resolution: "768P" },
 });
 
@@ -154,16 +154,16 @@ claude mcp add --transport http --scope user ImagineArt https://mcp.imagine.art 
 
 ## MiniMax H3 parameters
 
-`POST https://api.imagine.art/v1/video/generate` with `{"model": "minimax-h3", "input": {…}}`. Mode: image-to-video.
+`POST https://api.imagine.art/v1/video/generate` with `{"model": "minimax-h3-frames", "input": {…}}`. Mode: image-to-video.
 
 | Input | Type | Required | Range | Example |
 |---|---|---|---|---|
 | `image_url` | string (URL) | yes | public image URL, up to 2,048 characters | `"https://…/start.jpg"` |
 | `prompt` | string | yes | 1 to 2,000 characters | `"A busker plays acoustic …"` |
-| `duration` | integer | no | 3 to 12 seconds | `5` |
+| `duration` | integer | no | 5 to 15 seconds | `5` |
 | `resolution` | string | no | "480P" or "768P" | `"768P"` |
 
-Output is MP4 with an AAC stereo track. Live list: `GET https://api.imagine.art/v1/models/minimax-h3`.
+Output is MP4 with an AAC stereo track. Live list: `GET https://api.imagine.art/v1/models/minimax-h3-frames`.
 
 ## MiniMax H3 prompt tips
 
@@ -184,15 +184,15 @@ Made a good MiniMax H3 clip? [Share the prompt](https://github.com/imagine-art/m
 
 **How do I call the MiniMax H3 API from Python?** POST JSON to `/v1/video/generate` and poll `/v1/generations/<id>/status`. [`examples/python.py`](./examples/python.py) does it in about 40 lines with `requests`.
 
-**How long can a MiniMax H3 clip be?** 12 seconds through the API (`duration` 3 to 12).
+**How long can a MiniMax H3 clip be?** 15 seconds (`duration` 5 to 15).
 
-**Does it generate audio?** Yes. Every example clip came back with an AAC stereo track. Describe the sound in the prompt; there is no input to turn audio off.
+**Does it generate audio?** Yes. Every example clip came back with an AAC stereo track. Describe the sound in the prompt; send `"generate_audio": false` to turn audio off.
 
 **Can I use the videos commercially?** See ImagineArt's terms on [platform.imagine.art](https://platform.imagine.art/?utm_source=github&utm_medium=repo&utm_campaign=minimax-h3-api&utm_content=faq-terms).
 
-**MiniMax H3 vs Kling 4: which should I use?** MiniMax H3: 3 to 12 s, 480p or 768p, stereo sound placement. Kling 4: 3 to 30 s, 720p or 1080p. Both made the same tea clip [above](#same-prompt-4-models); see [Kling 4 API](https://github.com/imagine-art/kling-4-api) for its examples.
+**MiniMax H3 vs Kling 4: which should I use?** MiniMax H3: 5 to 15 s, 480p or 768p, stereo sound placement. Kling 4: 3 to 30 s, 720p or 1080p. Both made the same tea clip [above](#same-prompt-4-models); see [Kling 4 API](https://github.com/imagine-art/kling-4-api) for its examples.
 
-**Is text-to-video available?** Not through the API: `image_url` is required. Make the start frame with any image model, as in the quickstart.
+**Is text-to-video available?** Yes: send a `prompt` and no `image_url` to `minimax-h3`. To animate an image, use `minimax-h3-frames`, as in the quickstart.
 
 ## Related projects
 
